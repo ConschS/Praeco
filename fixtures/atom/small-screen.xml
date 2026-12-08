@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:small-screen</id>
+  <title>Small Screen Review</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-25T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/small-screen.xml" rel="self" type="application/atom+xml" />
+  <link href="https://small-screen.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Small Screen Review — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:024</id>
+    <title>Watching an independent film: notes for next time (24)</title>
+    <updated>2026-10-25T12:00:00Z</updated>
+    <published>2026-10-25T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/024" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: notes for next time (24).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/024"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:023</id>
+    <title>Watching an independent film: lessons from a small experiment (23)</title>
+    <updated>2026-10-24T12:00:00Z</updated>
+    <published>2026-10-24T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/023" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: lessons from a small experiment (23).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/023"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:022</id>
+    <title>Watching an independent film: a closer look (22)</title>
+    <updated>2026-10-23T12:00:00Z</updated>
+    <published>2026-10-23T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/022" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a closer look (22).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/022"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:021</id>
+    <title>Watching an independent film: questions worth asking (21)</title>
+    <updated>2026-10-22T12:00:00Z</updated>
+    <published>2026-10-22T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/021" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: questions worth asking (21).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/021"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:020</id>
+    <title>Watching an independent film: a practical guide (20)</title>
+    <updated>2026-10-21T12:00:00Z</updated>
+    <published>2026-10-21T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/020" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a practical guide (20).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/020"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:019</id>
+    <title>Watching an independent film: first impressions (19)</title>
+    <updated>2026-10-20T12:00:00Z</updated>
+    <published>2026-10-20T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/019" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: first impressions (19).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/019"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:018</id>
+    <title>Watching an independent film: notes for next time (18)</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/018" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: notes for next time (18).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/018"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:017</id>
+    <title>Watching an independent film: lessons from a small experiment (17)</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/017" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: lessons from a small experiment (17).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/017"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:016</id>
+    <title>Watching an independent film: a closer look (16)</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/016" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a closer look (16).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/016"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:015</id>
+    <title>Watching an independent film: questions worth asking (15)</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/015" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: questions worth asking (15).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/015"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:014</id>
+    <title>Watching an independent film: a practical guide (14)</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/014" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a practical guide (14).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/014"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:013</id>
+    <title>Watching an independent film: first impressions (13)</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/013" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: first impressions (13).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/013"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:012</id>
+    <title>Watching an independent film: notes for next time (12)</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/012" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: notes for next time (12).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/012"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:011</id>
+    <title>Watching an independent film: lessons from a small experiment (11)</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/011" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: lessons from a small experiment (11).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/011"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:010</id>
+    <title>Watching an independent film: a closer look (10)</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/010" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a closer look (10).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/010"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:009</id>
+    <title>Watching an independent film: questions worth asking (09)</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/009" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: questions worth asking (09).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/009"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:008</id>
+    <title>Watching an independent film: a practical guide (08)</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/008" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a practical guide (08).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/008"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:007</id>
+    <title>Watching an independent film: first impressions (07)</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/007" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: first impressions (07).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/007"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:006</id>
+    <title>Watching an independent film: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/006" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: notes for next time (06).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/006"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:005</id>
+    <title>Watching an independent film: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: lessons from a small experiment (05).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/005"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:004</id>
+    <title>Watching an independent film: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a closer look (04).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/004"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:003</id>
+    <title>Watching an independent film: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: questions worth asking (03).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/003"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:002</id>
+    <title>Watching an independent film: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: a practical guide (02).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/002"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-screen:entry:001</id>
+    <title>Watching an independent film: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://small-screen.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Watching an independent film: first impressions (01).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://small-screen.example.test/entries/001"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+</feed>

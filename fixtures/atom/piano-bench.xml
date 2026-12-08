@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en">
+  <id>urn:praeco:synthetic:piano-bench</id>
+  <title>At the Piano Bench</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-19T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/piano-bench.xml" rel="self" type="application/atom+xml" />
+  <link href="https://piano-bench.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>At the Piano Bench — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:018</id>
+    <title>Voicing a quiet melody: notes for next time (18)</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/018" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: notes for next time (18). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/018</summary>
+    <link href="https://media.example.test/piano-bench/018.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: notes for next time (18)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/018.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:017</id>
+    <title>Voicing a quiet melody: lessons from a small experiment (17)</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/017" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: lessons from a small experiment (17). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/017</summary>
+    <link href="https://media.example.test/piano-bench/017.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: lessons from a small experiment (17)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/017.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:016</id>
+    <title>Voicing a quiet melody: a closer look (16)</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/016" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: a closer look (16). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/016</summary>
+    <link href="https://media.example.test/piano-bench/016.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: a closer look (16)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/016.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:015</id>
+    <title>Voicing a quiet melody: questions worth asking (15)</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/015" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: questions worth asking (15). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/015</summary>
+    <link href="https://media.example.test/piano-bench/015.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: questions worth asking (15)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/015.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:014</id>
+    <title>Voicing a quiet melody: a practical guide (14)</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/014" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: a practical guide (14). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/014</summary>
+    <link href="https://media.example.test/piano-bench/014.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: a practical guide (14)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/014.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:013</id>
+    <title>Voicing a quiet melody: first impressions (13)</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/013" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: first impressions (13). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/013</summary>
+    <link href="https://media.example.test/piano-bench/013.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: first impressions (13)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/013.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:012</id>
+    <title>Voicing a quiet melody: notes for next time (12)</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/012" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: notes for next time (12). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/012</summary>
+    <link href="https://media.example.test/piano-bench/012.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: notes for next time (12)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/012.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:011</id>
+    <title>Voicing a quiet melody: lessons from a small experiment (11)</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/011" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: lessons from a small experiment (11). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/011</summary>
+    <link href="https://media.example.test/piano-bench/011.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: lessons from a small experiment (11)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/011.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:010</id>
+    <title>Voicing a quiet melody: a closer look (10)</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/010" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: a closer look (10). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/010</summary>
+    <link href="https://media.example.test/piano-bench/010.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: a closer look (10)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/010.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:009</id>
+    <title>Voicing a quiet melody: questions worth asking (09)</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/009" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: questions worth asking (09). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/009</summary>
+    <link href="https://media.example.test/piano-bench/009.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: questions worth asking (09)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/009.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:008</id>
+    <title>Voicing a quiet melody: a practical guide (08)</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/008" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: a practical guide (08). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/008</summary>
+    <link href="https://media.example.test/piano-bench/008.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: a practical guide (08)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/008.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:007</id>
+    <title>Voicing a quiet melody: first impressions (07)</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/007" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: first impressions (07). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/007</summary>
+    <link href="https://media.example.test/piano-bench/007.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: first impressions (07)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/007.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:006</id>
+    <title>Voicing a quiet melody: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/006" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: notes for next time (06). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/006</summary>
+    <link href="https://media.example.test/piano-bench/006.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: notes for next time (06)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/006.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:005</id>
+    <title>Voicing a quiet melody: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: lessons from a small experiment (05). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/005</summary>
+    <link href="https://media.example.test/piano-bench/005.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: lessons from a small experiment (05)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/005.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:004</id>
+    <title>Voicing a quiet melody: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: a closer look (04). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/004</summary>
+    <link href="https://media.example.test/piano-bench/004.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: a closer look (04)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/004.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:003</id>
+    <title>Voicing a quiet melody: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: questions worth asking (03). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/003</summary>
+    <link href="https://media.example.test/piano-bench/003.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: questions worth asking (03)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/003.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:002</id>
+    <title>Voicing a quiet melody: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: a practical guide (02). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/002</summary>
+    <link href="https://media.example.test/piano-bench/002.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: a practical guide (02)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/002.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:piano-bench:entry:001</id>
+    <title>Voicing a quiet melody: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://piano-bench.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Voicing a quiet melody: first impressions (01). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/001</summary>
+    <link href="https://media.example.test/piano-bench/001.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Voicing a quiet melody: first impressions (01)</media:title>
+      <media:thumbnail url="https://images.example.test/piano-bench/001.jpg" />
+    </media:group>
+  </entry>
+</feed>

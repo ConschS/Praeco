@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:xhtml="http://www.w3.org/1999/xhtml" xml:lang="en">
+  <id>urn:praeco:synthetic:map-room</id>
+  <title>The Map Room</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-25T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/map-room.xml" rel="self" type="application/atom+xml" />
+  <link href="https://map-room.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>The Map Room — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:024</id>
+    <title>Reading contours and river crossings: notes for next time (24)</title>
+    <updated>2026-10-25T12:00:00Z</updated>
+    <published>2026-10-25T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/024" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: notes for next time (24). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/024#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:023</id>
+    <title>Reading contours and river crossings: lessons from a small experiment (23)</title>
+    <updated>2026-10-24T12:00:00Z</updated>
+    <published>2026-10-24T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/023" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: lessons from a small experiment (23). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/023#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:022</id>
+    <title>Reading contours and river crossings: a closer look (22)</title>
+    <updated>2026-10-23T12:00:00Z</updated>
+    <published>2026-10-23T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/022" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a closer look (22). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/022#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:021</id>
+    <title>Reading contours and river crossings: questions worth asking (21)</title>
+    <updated>2026-10-22T12:00:00Z</updated>
+    <published>2026-10-22T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/021" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: questions worth asking (21). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/021#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:020</id>
+    <title>Reading contours and river crossings: a practical guide (20)</title>
+    <updated>2026-10-21T12:00:00Z</updated>
+    <published>2026-10-21T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/020" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a practical guide (20). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/020#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:019</id>
+    <title>Reading contours and river crossings: first impressions (19)</title>
+    <updated>2026-10-20T12:00:00Z</updated>
+    <published>2026-10-20T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/019" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: first impressions (19). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/019#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:018</id>
+    <title>Reading contours and river crossings: notes for next time (18)</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/018" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: notes for next time (18). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/018#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:017</id>
+    <title>Reading contours and river crossings: lessons from a small experiment (17)</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/017" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: lessons from a small experiment (17). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/017#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:016</id>
+    <title>Reading contours and river crossings: a closer look (16)</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/016" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a closer look (16). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/016#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:015</id>
+    <title>Reading contours and river crossings: questions worth asking (15)</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/015" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: questions worth asking (15). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/015#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:014</id>
+    <title>Reading contours and river crossings: a practical guide (14)</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/014" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a practical guide (14). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/014#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:013</id>
+    <title>Reading contours and river crossings: first impressions (13)</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/013" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: first impressions (13). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/013#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:012</id>
+    <title>Reading contours and river crossings: notes for next time (12)</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/012" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: notes for next time (12). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/012#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:011</id>
+    <title>Reading contours and river crossings: lessons from a small experiment (11)</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/011" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: lessons from a small experiment (11). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/011#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:010</id>
+    <title>Reading contours and river crossings: a closer look (10)</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/010" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a closer look (10). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/010#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:009</id>
+    <title>Reading contours and river crossings: questions worth asking (09)</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/009" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: questions worth asking (09). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/009#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:008</id>
+    <title>Reading contours and river crossings: a practical guide (08)</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/008" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a practical guide (08). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/008#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:007</id>
+    <title>Reading contours and river crossings: first impressions (07)</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/007" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: first impressions (07). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/007#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:006</id>
+    <title>Reading contours and river crossings: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/006" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: notes for next time (06). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/006#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:005</id>
+    <title>Reading contours and river crossings: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/005" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: lessons from a small experiment (05). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/005#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:004</id>
+    <title>Reading contours and river crossings: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/004" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a closer look (04). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/004#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:003</id>
+    <title>Reading contours and river crossings: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: questions worth asking (03). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:img src="https://images.example.test/garden-plan.png" alt="A hand-drawn garden plan with three raised beds" />
+        <xhtml:p>The referenced image is a future image-rendering test, not a resource to fetch in the text-reader milestone.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/003#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:002</id>
+    <title>Reading contours and river crossings: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: a practical guide (02). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/002#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:map-room:entry:001</id>
+    <title>Reading contours and river crossings: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://map-room.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Reading contours and river crossings: first impressions (01). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://map-room.example.test/entries/001#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+</feed>

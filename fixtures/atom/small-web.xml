@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:xhtml="http://www.w3.org/1999/xhtml" xml:lang="en">
+  <id>urn:praeco:synthetic:small-web</id>
+  <title>Small Web Letters</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-07T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/small-web.xml" rel="self" type="application/atom+xml" />
+  <link href="https://small-web.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Small Web Letters — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:small-web:entry:006</id>
+    <title>Links are enough to make a neighbourhood</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://small-web.example.test/entries/006" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Links are enough to make a neighbourhood. This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://small-web.example.test/entries/006#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-web:entry:005</id>
+    <title>A list of things worth keeping simple</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://small-web.example.test/entries/005" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>A list of things worth keeping simple. This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://small-web.example.test/entries/005#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-web:entry:004</id>
+    <title>Cafés, 雨, and a very small website</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://small-web.example.test/entries/004" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Cafés, 雨, and a very small website. This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://small-web.example.test/entries/004#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-web:entry:003</id>
+    <title>The picture that belongs with this paragraph</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://small-web.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>The picture that belongs with this paragraph. This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:img src="https://images.example.test/garden-plan.png" alt="A hand-drawn garden plan with three raised beds" />
+        <xhtml:p>The referenced image is a future image-rendering test, not a resource to fetch in the text-reader milestone.</xhtml:p>
+        <xhtml:a href="https://small-web.example.test/entries/003#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-web:entry:002</id>
+    <title>Notes from a site with no tracking</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://small-web.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Notes from a site with no tracking. This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://small-web.example.test/entries/002#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:small-web:entry:001</id>
+    <title>A garden is a collection of small decisions</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://small-web.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>A garden is a collection of small decisions. This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://small-web.example.test/entries/001#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+</feed>

@@ -1,0 +1,55 @@
+# World
+http://127.0.0.1:8765/world-dispatch.xml "World Dispatch – News"
+http://127.0.0.1:8765/city-desk.xml "City Desk – News"
+
+# Tech
+http://127.0.0.1:8765/systems-notebook.xml "Systems Notebook – Blog"
+http://127.0.0.1:8765/small-web.xml "Small Web Letters – Blog"
+http://127.0.0.1:8765/workshop-video.xml "The Workshop – Video"
+
+# UBC
+http://127.0.0.1:8765/campus-bulletin.xml "Campus Bulletin – Bulletin"
+http://127.0.0.1:8765/research-notes.xml "Research Field Notes – Blog"
+
+# Other
+http://127.0.0.1:8765/empty-feed.xml "A Quiet Source – Blog"
+
+# Science
+http://127.0.0.1:8765/orbit-notes.xml "Orbit Notes – Blog"
+http://127.0.0.1:8765/estuary-lab.xml "Estuary Lab – Newsletter"
+http://127.0.0.1:8765/moss-and-microbes.xml "Moss & Microbes – Blog"
+http://127.0.0.1:8765/field-station.xml "The Northern Field Station – News"
+http://127.0.0.1:8765/deep-time.xml "Deep Time Observatory – Video"
+http://127.0.0.1:8765/open-instruments.xml "Open Instruments – Blog"
+http://127.0.0.1:8765/night-garden.xml "Night Garden – Journal"
+http://127.0.0.1:8765/quiet-telescope.xml "The Quiet Telescope – Blog"
+
+# Music
+http://127.0.0.1:8765/mira-sen.xml "Mira Sen – YouTube"
+http://127.0.0.1:8765/practice-room.xml "The Practice Room – Blog"
+http://127.0.0.1:8765/score-notes.xml "Score Notes – Newsletter"
+http://127.0.0.1:8765/piano-bench.xml "At the Piano Bench – YouTube"
+http://127.0.0.1:8765/concert-ledger.xml "The Independent Chamber Music Concert and Recording Ledger – News"
+http://127.0.0.1:8765/sound-workshop.xml "Sound Workshop – Video"
+http://127.0.0.1:8765/cafe-cadence.xml "Café Cadence · 音楽 – Blog"
+http://127.0.0.1:8765/silent-metronome.xml "The Silent Metronome – Newsletter"
+
+# Outdoors
+http://127.0.0.1:8765/ridge-walks.xml "Ridge Walks – Blog"
+http://127.0.0.1:8765/trail-conditions.xml "Trail Conditions – Bulletin"
+http://127.0.0.1:8765/rain-coast.xml "Rain Coast Journal – Journal"
+http://127.0.0.1:8765/bike-shed.xml "The Bike Shed – YouTube"
+http://127.0.0.1:8765/map-room.xml "The Map Room – Blog"
+http://127.0.0.1:8765/camp-kitchen.xml "Camp Kitchen – Blog"
+http://127.0.0.1:8765/river-watch.xml "River Watch – News"
+http://127.0.0.1:8765/winter-paths.xml "Winter Paths – Bulletin"
+
+# Culture
+http://127.0.0.1:8765/book-window.xml "The Book Window – Newsletter"
+http://127.0.0.1:8765/print-studio.xml "Print Studio – YouTube"
+http://127.0.0.1:8765/city-archives.xml "City Archives – Blog"
+http://127.0.0.1:8765/table-notes.xml "Table Notes – Blog"
+http://127.0.0.1:8765/small-screen.xml "Small Screen Review – News"
+http://127.0.0.1:8765/design-margin.xml "In the Design Margin – Journal"
+http://127.0.0.1:8765/letters-abroad.xml "Letters from Elsewhere — café, 雨 & Δ – Blog"
+http://127.0.0.1:8765/closed-gallery.xml "The Closed Gallery – Newsletter"

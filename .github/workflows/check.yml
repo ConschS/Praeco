@@ -1,0 +1,31 @@
+name: Checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      matrix:
+        rust: ["1.90.0", stable]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: ${{ matrix.rust }}
+          components: rustfmt, clippy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: cargo fmt --check
+        if: matrix.rust == 'stable'
+      - run: cargo clippy --locked --all-targets -- -D warnings
+        if: matrix.rust == 'stable'
+      - run: cargo test --locked
+      - run: cargo build --locked
+      - run: python3 scripts/test_link_actions.py
+      - run: python3 scripts/test_generate_fixtures.py
+      - run: python3 scripts/generate-fixtures.py --check

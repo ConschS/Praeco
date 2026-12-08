@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en">
+  <id>urn:praeco:synthetic:mira-sen</id>
+  <title>Mira Sen</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-02T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/mira-sen.xml" rel="self" type="application/atom+xml" />
+  <link href="https://mira-sen.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Mira Sen — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:mira-sen:entry:001</id>
+    <title>Bowing and phrasing for violin: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://mira-sen.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Bowing and phrasing for violin: first impressions (01). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/001</summary>
+    <link href="https://media.example.test/mira-sen/001.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Bowing and phrasing for violin: first impressions (01)</media:title>
+      <media:thumbnail url="https://images.example.test/mira-sen/001.jpg" />
+    </media:group>
+  </entry>
+</feed>

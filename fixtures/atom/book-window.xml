@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:book-window</id>
+  <title>The Book Window</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-02T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/book-window.xml" rel="self" type="application/atom+xml" />
+  <link href="https://book-window.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>The Book Window — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:book-window:entry:001</id>
+    <title>Reading a collection of short stories: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://book-window.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="text">Reading a collection of short stories: first impressions (01).
+
+This is fictional feed-provided text, available without following the original link.
+
+A few practical details:
+• bring a notebook
+• check the published schedule
+• leave time for a quiet break
+
+Text can contain café, Δ, 日本語, &lt;angle brackets&gt;, and ampersands &amp; safely.</content>
+  </entry>
+</feed>

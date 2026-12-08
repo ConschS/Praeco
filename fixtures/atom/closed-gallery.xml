@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:closed-gallery</id>
+  <title>The Closed Gallery</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-01T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/closed-gallery.xml" rel="self" type="application/atom+xml" />
+  <link href="https://closed-gallery.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>The Closed Gallery — fictional editorial team</name>
+  </author>
+</feed>

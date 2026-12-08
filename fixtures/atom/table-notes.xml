@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:table-notes</id>
+  <title>Table Notes</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-19T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/table-notes.xml" rel="self" type="application/atom+xml" />
+  <link href="https://table-notes.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Table Notes — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:018</id>
+    <title>Cooking from a handwritten recipe: notes for next time (18)</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/018" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: notes for next time (18). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;&lt;h2&gt;Observation 1&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 2&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 3&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 4&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 5&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 6&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 7&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 8&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 9&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 10&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 11&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 12&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 13&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 14&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 15&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 16&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:017</id>
+    <title>Cooking from a handwritten recipe: lessons from a small experiment (17)</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/017" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: lessons from a small experiment (17). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:016</id>
+    <title>Cooking from a handwritten recipe: a closer look (16)</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/016" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: a closer look (16). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:015</id>
+    <title>Cooking from a handwritten recipe: questions worth asking (15)</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/015" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: questions worth asking (15). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:014</id>
+    <title>Cooking from a handwritten recipe: a practical guide (14)</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/014" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: a practical guide (14). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:013</id>
+    <title>Cooking from a handwritten recipe: first impressions (13)</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/013" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: first impressions (13). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:012</id>
+    <title>Cooking from a handwritten recipe: notes for next time (12)</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/012" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: notes for next time (12). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:011</id>
+    <title>Cooking from a handwritten recipe: lessons from a small experiment (11)</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/011" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: lessons from a small experiment (11). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:010</id>
+    <title>Cooking from a handwritten recipe: a closer look (10)</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/010" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: a closer look (10). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:009</id>
+    <title>Cooking from a handwritten recipe: questions worth asking (09)</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/009" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: questions worth asking (09). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:008</id>
+    <title>Cooking from a handwritten recipe: a practical guide (08)</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/008" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: a practical guide (08). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:007</id>
+    <title>Cooking from a handwritten recipe: first impressions (07)</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/007" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: first impressions (07). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:006</id>
+    <title>Cooking from a handwritten recipe: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/006" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: notes for next time (06). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:005</id>
+    <title>Cooking from a handwritten recipe: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/005" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: lessons from a small experiment (05). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:004</id>
+    <title>Cooking from a handwritten recipe: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/004" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: a closer look (04). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:003</id>
+    <title>Cooking from a handwritten recipe: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: questions worth asking (03). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:002</id>
+    <title>Cooking from a handwritten recipe: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: a practical guide (02). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:table-notes:entry:001</id>
+    <title>Cooking from a handwritten recipe: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://table-notes.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cooking from a handwritten recipe: first impressions (01). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+</feed>

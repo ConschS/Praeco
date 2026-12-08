@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en">
+  <id>urn:praeco:synthetic:workshop-video</id>
+  <title>The Workshop Channel</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-06T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/workshop-video.xml" rel="self" type="application/atom+xml" />
+  <link href="https://workshop-video.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>The Workshop Channel — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:workshop-video:entry:005</id>
+    <title>Finishing a shelf without rushing</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://workshop-video.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="text">Finishing a shelf without rushing. A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/005</summary>
+    <link href="https://media.example.test/workshop-video/005.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Finishing a shelf without rushing</media:title>
+      <media:thumbnail url="https://images.example.test/workshop-video/005.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:workshop-video:entry:004</id>
+    <title>Five ways to hold an awkward workpiece</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://workshop-video.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="text">Five ways to hold an awkward workpiece. A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/004</summary>
+    <link href="https://media.example.test/workshop-video/004.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Five ways to hold an awkward workpiece</media:title>
+      <media:thumbnail url="https://images.example.test/workshop-video/004.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:workshop-video:entry:003</id>
+    <title>A tour of the hand-tool drawer</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://workshop-video.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="text">A tour of the hand-tool drawer. A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/003</summary>
+    <link href="https://media.example.test/workshop-video/003.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>A tour of the hand-tool drawer</media:title>
+      <media:thumbnail url="https://images.example.test/workshop-video/003.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:workshop-video:entry:002</id>
+    <title>Repairing a loose chair joint</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://workshop-video.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="text">Repairing a loose chair joint. A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/002</summary>
+    <link href="https://media.example.test/workshop-video/002.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Repairing a loose chair joint</media:title>
+      <media:thumbnail url="https://images.example.test/workshop-video/002.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:workshop-video:entry:001</id>
+    <title>Making a small oak reading stand</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://workshop-video.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Making a small oak reading stand. A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/001</summary>
+    <link href="https://media.example.test/workshop-video/001.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Making a small oak reading stand</media:title>
+      <media:thumbnail url="https://images.example.test/workshop-video/001.jpg" />
+    </media:group>
+  </entry>
+</feed>

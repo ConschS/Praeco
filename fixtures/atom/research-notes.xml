@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:research-notes</id>
+  <title>Research Field Notes</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-05T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/research-notes.xml" rel="self" type="application/atom+xml" />
+  <link href="https://research-notes.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Research Field Notes — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:research-notes:entry:004</id>
+    <title>A title with café, Δ, 日本語, and ampersands &amp; more</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://research-notes.example.test/entries/004" rel="alternate" type="text/html" />
+    <content type="text">A title with café, Δ, 日本語, and ampersands &amp; more.
+
+This is fictional feed-provided text, available without following the original link.
+
+A few practical details:
+• bring a notebook
+• check the published schedule
+• leave time for a quiet break
+
+Text can contain café, Δ, 日本語, &lt;angle brackets&gt;, and ampersands &amp; safely.</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:research-notes:entry:003</id>
+    <title>An update is not always a new publication</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <link href="https://research-notes.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="text">An update is not always a new publication.
+
+This is fictional feed-provided text, available without following the original link.
+
+A few practical details:
+• bring a notebook
+• check the published schedule
+• leave time for a quiet break
+
+Text can contain café, Δ, 日本語, &lt;angle brackets&gt;, and ampersands &amp; safely.</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:research-notes:entry:002</id>
+    <title>What the river sensors recorded this week</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://research-notes.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="text">What the river sensors recorded this week.
+
+This is fictional feed-provided text, available without following the original link.
+
+A few practical details:
+• bring a notebook
+• check the published schedule
+• leave time for a quiet break
+
+Text can contain café, Δ, 日本語, &lt;angle brackets&gt;, and ampersands &amp; safely.</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:research-notes:entry:001</id>
+    <title>Measuring rain without losing the notebook</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://research-notes.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="text">Measuring rain without losing the notebook.
+
+This is fictional feed-provided text, available without following the original link.
+
+A few practical details:
+• bring a notebook
+• check the published schedule
+• leave time for a quiet break
+
+Text can contain café, Δ, 日本語, &lt;angle brackets&gt;, and ampersands &amp; safely.</content>
+  </entry>
+</feed>

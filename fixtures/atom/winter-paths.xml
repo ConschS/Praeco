@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:winter-paths</id>
+  <title>Winter Paths</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-01T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/winter-paths.xml" rel="self" type="application/atom+xml" />
+  <link href="https://winter-paths.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Winter Paths — fictional editorial team</name>
+  </author>
+</feed>

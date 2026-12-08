@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:city-desk</id>
+  <title>City Desk</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-06T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/city-desk.xml" rel="self" type="application/atom+xml" />
+  <link href="https://city-desk.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>City Desk — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:city-desk:entry:005</id>
+    <title>Market traders prepare for the rainy season</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://city-desk.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Market traders prepare for the rainy season.&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://city-desk.example.test/entries/005"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:city-desk:entry:004</id>
+    <title>How the neighbourhood tool library works</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://city-desk.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;How the neighbourhood tool library works.&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://city-desk.example.test/entries/004"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:city-desk:entry:003</id>
+    <title>Council publishes its winter shelter plan</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://city-desk.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Council publishes its winter shelter plan.&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://city-desk.example.test/entries/003"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:city-desk:entry:002</id>
+    <title>A short guide to the new bus routes</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://city-desk.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;A short guide to the new bus routes.&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://city-desk.example.test/entries/002"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:city-desk:entry:001</id>
+    <title>The station square will reopen on Saturday</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://city-desk.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;The station square will reopen on Saturday.&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://city-desk.example.test/entries/001"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+</feed>

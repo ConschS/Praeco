@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:systems-notebook</id>
+  <title>Systems Notebook</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-21T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/systems-notebook.xml" rel="self" type="application/atom+xml" />
+  <link href="https://systems-notebook.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Systems Notebook — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:020</id>
+    <title>One key to quit, one key to go back</title>
+    <updated>2026-10-21T12:00:00Z</updated>
+    <published>2026-10-21T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/020" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;One key to quit, one key to go back. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:019</id>
+    <title>Relative numbers belong beside the list</title>
+    <updated>2026-10-20T12:00:00Z</updated>
+    <published>2026-10-20T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/019" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Relative numbers belong beside the list. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:018</id>
+    <title>A long article for checking margins and scrolling</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/018" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;A long article for checking margins and scrolling. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;&lt;h2&gt;Observation 1&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 2&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 3&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 4&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 5&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 6&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 7&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 8&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 9&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 10&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 11&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 12&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 13&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 14&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 15&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;&lt;h2&gt;Observation 16&lt;/h2&gt;&lt;p&gt;A long reading view needs comfortable margins and predictable scrolling. A wrapped paragraph is not a new article. Returning to the list should preserve your position, and an update should not interrupt the text in front of you.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:017</id>
+    <title>Let the user choose their video player</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/017" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Let the user choose their video player. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:016</id>
+    <title>A useful boundary between fetching and drawing</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/016" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;A useful boundary between fetching and drawing. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:015</id>
+    <title>Opening is different from highlighting</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/015" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Opening is different from highlighting. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:014</id>
+    <title>Find in this list, not in the whole library</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/014" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Find in this list, not in the whole library. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:013</id>
+    <title>A good error names the broken line</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/013" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;A good error names the broken line. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:012</id>
+    <title>Keep source order under the reader's control</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/012" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Keep source order under the reader's control. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:011</id>
+    <title>A shell is not an argument list</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/011" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;A shell is not an argument list. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:010</id>
+    <title>Cache eviction without unread exceptions</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/010" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Cache eviction without unread exceptions. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:009</id>
+    <title>Unicode is not measured in bytes</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/009" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Unicode is not measured in bytes. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:008</id>
+    <title>Why a summary should stay a summary</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/008" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Why a summary should stay a summary. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:007</id>
+    <title>Designing the quiet path through an interface</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/007" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Designing the quiet path through an interface. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:006</id>
+    <title>A failed refresh is not an empty feed</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/006" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;A failed refresh is not an empty feed. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:005</id>
+    <title>Choosing stable identities for changing documents</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/005" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Choosing stable identities for changing documents. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:004</id>
+    <title>A configuration file should be readable</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/004" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;A configuration file should be readable. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:003</id>
+    <title>Reading state is not feed metadata</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Reading state is not feed metadata. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:002</id>
+    <title>Small commands, useful boundaries</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Small commands, useful boundaries. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:systems-notebook:entry:001</id>
+    <title>Give the terminal back when you leave</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://systems-notebook.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Give the terminal back when you leave. This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+</feed>

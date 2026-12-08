@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:open-instruments</id>
+  <title>Open Instruments</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-07T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/open-instruments.xml" rel="self" type="application/atom+xml" />
+  <link href="https://open-instruments.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Open Instruments — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:open-instruments:entry:006</id>
+    <title>Building a low-cost rain gauge: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://open-instruments.example.test/entries/006" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Building a low-cost rain gauge: notes for next time (06). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:open-instruments:entry:005</id>
+    <title>Building a low-cost rain gauge: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://open-instruments.example.test/entries/005" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Building a low-cost rain gauge: lessons from a small experiment (05). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:open-instruments:entry:004</id>
+    <title>Building a low-cost rain gauge: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://open-instruments.example.test/entries/004" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Building a low-cost rain gauge: a closer look (04). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:open-instruments:entry:003</id>
+    <title>Building a low-cost rain gauge: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://open-instruments.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Building a low-cost rain gauge: questions worth asking (03). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:open-instruments:entry:002</id>
+    <title>Building a low-cost rain gauge: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://open-instruments.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Building a low-cost rain gauge: a practical guide (02). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:open-instruments:entry:001</id>
+    <title>Building a low-cost rain gauge: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://open-instruments.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="html">&lt;p&gt;Building a low-cost rain gauge: first impressions (01). This is fictional full-text content for testing a focused RSS reader.&lt;/p&gt;&lt;h2&gt;A small, predictable interaction&lt;/h2&gt;&lt;p&gt;The reader chooses a source, opens an entry, and reads. Highlighting is not opening; going back is not quitting.&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Make the ordinary path pleasant before adding more paths.&lt;/p&gt;&lt;/blockquote&gt;&lt;ul&gt;&lt;li&gt;Keep the user's source order.&lt;/li&gt;&lt;li&gt;Show clear unread indicators.&lt;/li&gt;&lt;li&gt;Let external tools handle their specialties.&lt;/li&gt;&lt;/ul&gt;&lt;pre&gt;&lt;code&gt;praeco
+# illustrative text, not a command to execute&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Further reading: &lt;a href="/about"&gt;about this notebook&lt;/a&gt; and &lt;a href="https://reading.example.test/guide"&gt;a reader guide&lt;/a&gt;. Return to the &lt;a href="/about"&gt;notebook overview&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+</feed>

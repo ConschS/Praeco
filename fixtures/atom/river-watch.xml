@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:river-watch</id>
+  <title>River Watch</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-04T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/river-watch.xml" rel="self" type="application/atom+xml" />
+  <link href="https://river-watch.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>River Watch — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:river-watch:entry:003</id>
+    <title>Following the seasonal river level: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://river-watch.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Following the seasonal river level: questions worth asking (03).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://river-watch.example.test/entries/003"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:river-watch:entry:002</id>
+    <title>Following the seasonal river level: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://river-watch.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Following the seasonal river level: a practical guide (02).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://river-watch.example.test/entries/002"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:river-watch:entry:001</id>
+    <title>Following the seasonal river level: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://river-watch.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="html">&lt;p&gt;Following the seasonal river level: first impressions (01).&lt;/p&gt;&lt;p&gt;A &lt;strong&gt;summary-only&lt;/strong&gt; city bulletin with &lt;em&gt;limited detail&lt;/em&gt; and a &lt;a href="https://river-watch.example.test/entries/001"&gt;publisher link&lt;/a&gt;.&lt;/p&gt;</summary>
+  </entry>
+</feed>

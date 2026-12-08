@@ -1,0 +1,372 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en">
+  <id>urn:praeco:synthetic:deep-time</id>
+  <title>Deep Time Observatory</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-25T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/deep-time.xml" rel="self" type="application/atom+xml" />
+  <link href="https://deep-time.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Deep Time Observatory — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:024</id>
+    <title>Reading layers of ancient rock: notes for next time (24)</title>
+    <updated>2026-10-25T12:00:00Z</updated>
+    <published>2026-10-25T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/024" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: notes for next time (24). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/024</summary>
+    <link href="https://media.example.test/deep-time/024.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: notes for next time (24)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/024.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:023</id>
+    <title>Reading layers of ancient rock: lessons from a small experiment (23)</title>
+    <updated>2026-10-24T12:00:00Z</updated>
+    <published>2026-10-24T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/023" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: lessons from a small experiment (23). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/023</summary>
+    <link href="https://media.example.test/deep-time/023.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: lessons from a small experiment (23)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/023.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:022</id>
+    <title>Reading layers of ancient rock: a closer look (22)</title>
+    <updated>2026-10-23T12:00:00Z</updated>
+    <published>2026-10-23T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/022" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a closer look (22). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/022</summary>
+    <link href="https://media.example.test/deep-time/022.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a closer look (22)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/022.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:021</id>
+    <title>Reading layers of ancient rock: questions worth asking (21)</title>
+    <updated>2026-10-22T12:00:00Z</updated>
+    <published>2026-10-22T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/021" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: questions worth asking (21). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/021</summary>
+    <link href="https://media.example.test/deep-time/021.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: questions worth asking (21)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/021.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:020</id>
+    <title>Reading layers of ancient rock: a practical guide (20)</title>
+    <updated>2026-10-21T12:00:00Z</updated>
+    <published>2026-10-21T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/020" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a practical guide (20). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/020</summary>
+    <link href="https://media.example.test/deep-time/020.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a practical guide (20)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/020.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:019</id>
+    <title>Reading layers of ancient rock: first impressions (19)</title>
+    <updated>2026-10-20T12:00:00Z</updated>
+    <published>2026-10-20T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/019" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: first impressions (19). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/019</summary>
+    <link href="https://media.example.test/deep-time/019.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: first impressions (19)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/019.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:018</id>
+    <title>Reading layers of ancient rock: notes for next time (18)</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/018" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: notes for next time (18). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/018</summary>
+    <link href="https://media.example.test/deep-time/018.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: notes for next time (18)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/018.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:017</id>
+    <title>Reading layers of ancient rock: lessons from a small experiment (17)</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/017" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: lessons from a small experiment (17). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/017</summary>
+    <link href="https://media.example.test/deep-time/017.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: lessons from a small experiment (17)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/017.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:016</id>
+    <title>Reading layers of ancient rock: a closer look (16)</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/016" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a closer look (16). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/016</summary>
+    <link href="https://media.example.test/deep-time/016.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a closer look (16)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/016.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:015</id>
+    <title>Reading layers of ancient rock: questions worth asking (15)</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/015" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: questions worth asking (15). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/015</summary>
+    <link href="https://media.example.test/deep-time/015.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: questions worth asking (15)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/015.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:014</id>
+    <title>Reading layers of ancient rock: a practical guide (14)</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/014" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a practical guide (14). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/014</summary>
+    <link href="https://media.example.test/deep-time/014.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a practical guide (14)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/014.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:013</id>
+    <title>Reading layers of ancient rock: first impressions (13)</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/013" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: first impressions (13). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/013</summary>
+    <link href="https://media.example.test/deep-time/013.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: first impressions (13)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/013.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:012</id>
+    <title>Reading layers of ancient rock: notes for next time (12)</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/012" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: notes for next time (12). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/012</summary>
+    <link href="https://media.example.test/deep-time/012.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: notes for next time (12)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/012.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:011</id>
+    <title>Reading layers of ancient rock: lessons from a small experiment (11)</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/011" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: lessons from a small experiment (11). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/011</summary>
+    <link href="https://media.example.test/deep-time/011.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: lessons from a small experiment (11)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/011.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:010</id>
+    <title>Reading layers of ancient rock: a closer look (10)</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/010" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a closer look (10). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/010</summary>
+    <link href="https://media.example.test/deep-time/010.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a closer look (10)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/010.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:009</id>
+    <title>Reading layers of ancient rock: questions worth asking (09)</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/009" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: questions worth asking (09). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/009</summary>
+    <link href="https://media.example.test/deep-time/009.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: questions worth asking (09)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/009.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:008</id>
+    <title>Reading layers of ancient rock: a practical guide (08)</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/008" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a practical guide (08). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/008</summary>
+    <link href="https://media.example.test/deep-time/008.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a practical guide (08)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/008.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:007</id>
+    <title>Reading layers of ancient rock: first impressions (07)</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/007" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: first impressions (07). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/007</summary>
+    <link href="https://media.example.test/deep-time/007.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: first impressions (07)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/007.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:006</id>
+    <title>Reading layers of ancient rock: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/006" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: notes for next time (06). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/006</summary>
+    <link href="https://media.example.test/deep-time/006.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: notes for next time (06)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/006.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:005</id>
+    <title>Reading layers of ancient rock: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: lessons from a small experiment (05). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/005</summary>
+    <link href="https://media.example.test/deep-time/005.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: lessons from a small experiment (05)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/005.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:004</id>
+    <title>Reading layers of ancient rock: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a closer look (04). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/004</summary>
+    <link href="https://media.example.test/deep-time/004.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a closer look (04)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/004.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:003</id>
+    <title>Reading layers of ancient rock: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: questions worth asking (03). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/003</summary>
+    <link href="https://media.example.test/deep-time/003.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: questions worth asking (03)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/003.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:002</id>
+    <title>Reading layers of ancient rock: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: a practical guide (02). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/002</summary>
+    <link href="https://media.example.test/deep-time/002.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: a practical guide (02)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/002.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:deep-time:entry:001</id>
+    <title>Reading layers of ancient rock: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://deep-time.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Reading layers of ancient rock: first impressions (01). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/001</summary>
+    <link href="https://media.example.test/deep-time/001.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Reading layers of ancient rock: first impressions (01)</media:title>
+      <media:thumbnail url="https://images.example.test/deep-time/001.jpg" />
+    </media:group>
+  </entry>
+</feed>

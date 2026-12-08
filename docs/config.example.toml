@@ -1,0 +1,20 @@
+# Copy to ~/.config/praeco/config.toml
+# (or $XDG_CONFIG_HOME/praeco/config.toml).
+# Restart Praeco after editing. Subscriptions stay in the separate urls file.
+
+# v opens the selected entry's original URL in mpv.
+# In an article, 2v opens link [2] instead.
+[actions.v]
+command = ["mpv", "--", "{url}"]
+# Foreground is the default: Praeco returns when the program exits.
+mode = "foreground"
+
+# Uppercase V is a separate action: audio only.
+[actions.V]
+command = ["mpv", "--no-video", "--", "{url}"]
+
+# o and O default to xdg-open in the background even without a config file.
+# Override either one independently, for example:
+[actions.o]
+command = ["xdg-open", "{url}"]
+mode = "background"

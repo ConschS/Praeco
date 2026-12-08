@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:xhtml="http://www.w3.org/1999/xhtml" xml:lang="en">
+  <id>urn:praeco:synthetic:cafe-cadence</id>
+  <title>Café Cadence · 音楽</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-04T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/cafe-cadence.xml" rel="self" type="application/atom+xml" />
+  <link href="https://cafe-cadence.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Café Cadence · 音楽 — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:cafe-cadence:entry:003</id>
+    <title>Finding rhythm in an unfamiliar piece: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://cafe-cadence.example.test/entries/003" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Finding rhythm in an unfamiliar piece: questions worth asking (03). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:img src="https://images.example.test/garden-plan.png" alt="A hand-drawn garden plan with three raised beds" />
+        <xhtml:p>The referenced image is a future image-rendering test, not a resource to fetch in the text-reader milestone.</xhtml:p>
+        <xhtml:a href="https://cafe-cadence.example.test/entries/003#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:cafe-cadence:entry:002</id>
+    <title>Finding rhythm in an unfamiliar piece: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://cafe-cadence.example.test/entries/002" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Finding rhythm in an unfamiliar piece: a practical guide (02). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://cafe-cadence.example.test/entries/002#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:cafe-cadence:entry:001</id>
+    <title>Finding rhythm in an unfamiliar piece: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://cafe-cadence.example.test/entries/001" rel="alternate" type="text/html" />
+    <content type="xhtml">
+      <xhtml:div>
+        <xhtml:p>Finding rhythm in an unfamiliar piece: first impressions (01). This fictional letter uses Atom's XHTML content form.</xhtml:p>
+        <xhtml:p>An unhurried page can hold a thought without asking the reader to do anything else.</xhtml:p>
+        <xhtml:a href="https://cafe-cadence.example.test/entries/001#notes">Notes and references</xhtml:a>
+      </xhtml:div>
+    </content>
+  </entry>
+</feed>

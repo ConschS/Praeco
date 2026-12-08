@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en">
+  <id>urn:praeco:synthetic:sound-workshop</id>
+  <title>Sound Workshop</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-07T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/sound-workshop.xml" rel="self" type="application/atom+xml" />
+  <link href="https://sound-workshop.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>Sound Workshop — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:sound-workshop:entry:006</id>
+    <title>Recording acoustic instruments at home: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://sound-workshop.example.test/entries/006" rel="alternate" type="text/html" />
+    <summary type="text">Recording acoustic instruments at home: notes for next time (06). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/006</summary>
+    <link href="https://media.example.test/sound-workshop/006.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Recording acoustic instruments at home: notes for next time (06)</media:title>
+      <media:thumbnail url="https://images.example.test/sound-workshop/006.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:sound-workshop:entry:005</id>
+    <title>Recording acoustic instruments at home: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://sound-workshop.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="text">Recording acoustic instruments at home: lessons from a small experiment (05). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/005</summary>
+    <link href="https://media.example.test/sound-workshop/005.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Recording acoustic instruments at home: lessons from a small experiment (05)</media:title>
+      <media:thumbnail url="https://images.example.test/sound-workshop/005.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:sound-workshop:entry:004</id>
+    <title>Recording acoustic instruments at home: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://sound-workshop.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="text">Recording acoustic instruments at home: a closer look (04). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/004</summary>
+    <link href="https://media.example.test/sound-workshop/004.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Recording acoustic instruments at home: a closer look (04)</media:title>
+      <media:thumbnail url="https://images.example.test/sound-workshop/004.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:sound-workshop:entry:003</id>
+    <title>Recording acoustic instruments at home: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://sound-workshop.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="text">Recording acoustic instruments at home: questions worth asking (03). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/003</summary>
+    <link href="https://media.example.test/sound-workshop/003.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Recording acoustic instruments at home: questions worth asking (03)</media:title>
+      <media:thumbnail url="https://images.example.test/sound-workshop/003.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:sound-workshop:entry:002</id>
+    <title>Recording acoustic instruments at home: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://sound-workshop.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="text">Recording acoustic instruments at home: a practical guide (02). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/002</summary>
+    <link href="https://media.example.test/sound-workshop/002.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Recording acoustic instruments at home: a practical guide (02)</media:title>
+      <media:thumbnail url="https://images.example.test/sound-workshop/002.jpg" />
+    </media:group>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:sound-workshop:entry:001</id>
+    <title>Recording acoustic instruments at home: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://sound-workshop.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Recording acoustic instruments at home: first impressions (01). A fictional twelve-minute video. Praeco displays this description; the user's chosen external program handles playback.
+
+Project notes: https://workshop-notes.example.test/projects/001</summary>
+    <link href="https://media.example.test/sound-workshop/001.mp4" rel="enclosure" type="video/mp4" length="12345678" />
+    <media:group>
+      <media:title>Recording acoustic instruments at home: first impressions (01)</media:title>
+      <media:thumbnail url="https://images.example.test/sound-workshop/001.jpg" />
+    </media:group>
+  </entry>
+</feed>

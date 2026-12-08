@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:field-station</id>
+  <title>The Northern Field Station</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-19T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/field-station.xml" rel="self" type="application/atom+xml" />
+  <link href="https://field-station.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>The Northern Field Station — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:018</id>
+    <title>Tracking a changing coastline: notes for next time (18)</title>
+    <updated>2026-10-19T12:00:00Z</updated>
+    <published>2026-10-19T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/018" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: notes for next time (18). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:017</id>
+    <title>Tracking a changing coastline: lessons from a small experiment (17)</title>
+    <updated>2026-10-18T12:00:00Z</updated>
+    <published>2026-10-18T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/017" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: lessons from a small experiment (17). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:016</id>
+    <title>Tracking a changing coastline: a closer look (16)</title>
+    <updated>2026-10-17T12:00:00Z</updated>
+    <published>2026-10-17T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/016" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: a closer look (16). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:015</id>
+    <title>Tracking a changing coastline: questions worth asking (15)</title>
+    <updated>2026-10-16T12:00:00Z</updated>
+    <published>2026-10-16T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/015" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: questions worth asking (15). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:014</id>
+    <title>Tracking a changing coastline: a practical guide (14)</title>
+    <updated>2026-10-15T12:00:00Z</updated>
+    <published>2026-10-15T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/014" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: a practical guide (14). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:013</id>
+    <title>Tracking a changing coastline: first impressions (13)</title>
+    <updated>2026-10-14T12:00:00Z</updated>
+    <published>2026-10-14T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/013" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: first impressions (13). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:012</id>
+    <title>Tracking a changing coastline: notes for next time (12)</title>
+    <updated>2026-10-13T12:00:00Z</updated>
+    <published>2026-10-13T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/012" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: notes for next time (12). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:011</id>
+    <title>Tracking a changing coastline: lessons from a small experiment (11)</title>
+    <updated>2026-10-12T12:00:00Z</updated>
+    <published>2026-10-12T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/011" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: lessons from a small experiment (11). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:010</id>
+    <title>Tracking a changing coastline: a closer look (10)</title>
+    <updated>2026-10-11T12:00:00Z</updated>
+    <published>2026-10-11T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/010" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: a closer look (10). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:009</id>
+    <title>Tracking a changing coastline: questions worth asking (09)</title>
+    <updated>2026-10-10T12:00:00Z</updated>
+    <published>2026-10-10T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/009" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: questions worth asking (09). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:008</id>
+    <title>Tracking a changing coastline: a practical guide (08)</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/008" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: a practical guide (08). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:007</id>
+    <title>Tracking a changing coastline: first impressions (07)</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/007" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: first impressions (07). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:006</id>
+    <title>Tracking a changing coastline: notes for next time (06)</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/006" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: notes for next time (06). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:005</id>
+    <title>Tracking a changing coastline: lessons from a small experiment (05)</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: lessons from a small experiment (05). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:004</id>
+    <title>Tracking a changing coastline: a closer look (04)</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: a closer look (04). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:003</id>
+    <title>Tracking a changing coastline: questions worth asking (03)</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: questions worth asking (03). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:002</id>
+    <title>Tracking a changing coastline: a practical guide (02)</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: a practical guide (02). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:field-station:entry:001</id>
+    <title>Tracking a changing coastline: first impressions (01)</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://field-station.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Tracking a changing coastline: first impressions (01). This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+</feed>

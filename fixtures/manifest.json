@@ -1,0 +1,297 @@
+{
+  "description": "Synthetic data only; counts cover initial feed responses before 15-entry retention.",
+  "feeds": [
+    {
+      "file": "atom/world-dispatch.xml",
+      "title": "World Dispatch",
+      "section": "World",
+      "entries": 8,
+      "content_kind": "summary"
+    },
+    {
+      "file": "atom/city-desk.xml",
+      "title": "City Desk",
+      "section": "World",
+      "entries": 5,
+      "content_kind": "html-summary"
+    },
+    {
+      "file": "atom/systems-notebook.xml",
+      "title": "Systems Notebook",
+      "section": "Tech",
+      "entries": 20,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/small-web.xml",
+      "title": "Small Web Letters",
+      "section": "Tech",
+      "entries": 6,
+      "content_kind": "xhtml"
+    },
+    {
+      "file": "atom/workshop-video.xml",
+      "title": "The Workshop Channel",
+      "section": "Tech",
+      "entries": 5,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/campus-bulletin.xml",
+      "title": "Campus Bulletin",
+      "section": "UBC",
+      "entries": 6,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/research-notes.xml",
+      "title": "Research Field Notes",
+      "section": "UBC",
+      "entries": 4,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/empty-feed.xml",
+      "title": "A Quiet Source",
+      "section": "Other",
+      "entries": 0,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/orbit-notes.xml",
+      "title": "Orbit Notes",
+      "section": "Science",
+      "entries": 1,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/estuary-lab.xml",
+      "title": "Estuary Lab",
+      "section": "Science",
+      "entries": 4,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/moss-and-microbes.xml",
+      "title": "Moss & Microbes",
+      "section": "Science",
+      "entries": 9,
+      "content_kind": "xhtml"
+    },
+    {
+      "file": "atom/field-station.xml",
+      "title": "The Northern Field Station",
+      "section": "Science",
+      "entries": 18,
+      "content_kind": "summary"
+    },
+    {
+      "file": "atom/deep-time.xml",
+      "title": "Deep Time Observatory",
+      "section": "Science",
+      "entries": 24,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/open-instruments.xml",
+      "title": "Open Instruments",
+      "section": "Science",
+      "entries": 6,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/night-garden.xml",
+      "title": "Night Garden",
+      "section": "Science",
+      "entries": 3,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/quiet-telescope.xml",
+      "title": "The Quiet Telescope",
+      "section": "Science",
+      "entries": 0,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/mira-sen.xml",
+      "title": "Mira Sen",
+      "section": "Music",
+      "entries": 1,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/practice-room.xml",
+      "title": "The Practice Room",
+      "section": "Music",
+      "entries": 4,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/score-notes.xml",
+      "title": "Score Notes",
+      "section": "Music",
+      "entries": 9,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/piano-bench.xml",
+      "title": "At the Piano Bench",
+      "section": "Music",
+      "entries": 18,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/concert-ledger.xml",
+      "title": "The Independent Chamber Music Concert and Recording Ledger",
+      "section": "Music",
+      "entries": 24,
+      "content_kind": "html-summary"
+    },
+    {
+      "file": "atom/sound-workshop.xml",
+      "title": "Sound Workshop",
+      "section": "Music",
+      "entries": 6,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/cafe-cadence.xml",
+      "title": "Café Cadence · 音楽",
+      "section": "Music",
+      "entries": 3,
+      "content_kind": "xhtml"
+    },
+    {
+      "file": "atom/silent-metronome.xml",
+      "title": "The Silent Metronome",
+      "section": "Music",
+      "entries": 0,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/ridge-walks.xml",
+      "title": "Ridge Walks",
+      "section": "Outdoors",
+      "entries": 1,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/trail-conditions.xml",
+      "title": "Trail Conditions",
+      "section": "Outdoors",
+      "entries": 4,
+      "content_kind": "summary"
+    },
+    {
+      "file": "atom/rain-coast.xml",
+      "title": "Rain Coast Journal",
+      "section": "Outdoors",
+      "entries": 9,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/bike-shed.xml",
+      "title": "The Bike Shed",
+      "section": "Outdoors",
+      "entries": 18,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/map-room.xml",
+      "title": "The Map Room",
+      "section": "Outdoors",
+      "entries": 24,
+      "content_kind": "xhtml"
+    },
+    {
+      "file": "atom/camp-kitchen.xml",
+      "title": "Camp Kitchen",
+      "section": "Outdoors",
+      "entries": 6,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/river-watch.xml",
+      "title": "River Watch",
+      "section": "Outdoors",
+      "entries": 3,
+      "content_kind": "html-summary"
+    },
+    {
+      "file": "atom/winter-paths.xml",
+      "title": "Winter Paths",
+      "section": "Outdoors",
+      "entries": 0,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/book-window.xml",
+      "title": "The Book Window",
+      "section": "Culture",
+      "entries": 1,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/print-studio.xml",
+      "title": "Print Studio",
+      "section": "Culture",
+      "entries": 4,
+      "content_kind": "video"
+    },
+    {
+      "file": "atom/city-archives.xml",
+      "title": "City Archives",
+      "section": "Culture",
+      "entries": 9,
+      "content_kind": "xhtml"
+    },
+    {
+      "file": "atom/table-notes.xml",
+      "title": "Table Notes",
+      "section": "Culture",
+      "entries": 18,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/small-screen.xml",
+      "title": "Small Screen Review",
+      "section": "Culture",
+      "entries": 24,
+      "content_kind": "html-summary"
+    },
+    {
+      "file": "atom/design-margin.xml",
+      "title": "In the Design Margin",
+      "section": "Culture",
+      "entries": 6,
+      "content_kind": "html"
+    },
+    {
+      "file": "atom/letters-abroad.xml",
+      "title": "Letters from Elsewhere — café, 雨 & Δ",
+      "section": "Culture",
+      "entries": 3,
+      "content_kind": "text"
+    },
+    {
+      "file": "atom/closed-gallery.xml",
+      "title": "The Closed Gallery",
+      "section": "Culture",
+      "entries": 0,
+      "content_kind": "text"
+    }
+  ],
+  "snapshots": [
+    {
+      "file": "atom/snapshots/systems-notebook-updated.xml",
+      "entries": 20,
+      "same_source_as": "atom/systems-notebook.xml",
+      "changes": [
+        "Entry 21 added",
+        "Entry 20 revised with stable ID",
+        "Entry 1 omitted"
+      ]
+    }
+  ]
+}

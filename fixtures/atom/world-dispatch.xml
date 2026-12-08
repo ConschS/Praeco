@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>urn:praeco:synthetic:world-dispatch</id>
+  <title>World Dispatch</title>
+  <subtitle>Fictional development fixture; not a real publication.</subtitle>
+  <updated>2026-10-09T12:00:00Z</updated>
+  <link href="http://127.0.0.1:8765/world-dispatch.xml" rel="self" type="application/atom+xml" />
+  <link href="https://world-dispatch.example.test/" rel="alternate" type="text/html" />
+  <author>
+    <name>World Dispatch — fictional editorial team</name>
+  </author>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:008</id>
+    <title>What a quieter street sounds like</title>
+    <updated>2026-10-09T12:00:00Z</updated>
+    <published>2026-10-09T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/008" rel="alternate" type="text/html" />
+    <summary type="text">What a quieter street sounds like. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:007</id>
+    <title>A repair cooperative opens its doors</title>
+    <updated>2026-10-08T12:00:00Z</updated>
+    <published>2026-10-08T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/007" rel="alternate" type="text/html" />
+    <summary type="text">A repair cooperative opens its doors. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:006</id>
+    <title>Community kitchens compare notes across cities</title>
+    <updated>2026-10-07T12:00:00Z</updated>
+    <published>2026-10-07T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/006" rel="alternate" type="text/html" />
+    <summary type="text">Community kitchens compare notes across cities. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:005</id>
+    <title>The long work of restoring a wetland</title>
+    <updated>2026-10-06T12:00:00Z</updated>
+    <published>2026-10-06T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/005" rel="alternate" type="text/html" />
+    <summary type="text">The long work of restoring a wetland. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:004</id>
+    <title>Public maps help residents track summer heat</title>
+    <updated>2026-10-05T12:00:00Z</updated>
+    <published>2026-10-05T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/004" rel="alternate" type="text/html" />
+    <summary type="text">Public maps help residents track summer heat. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:003</id>
+    <title>A library that travels between border towns</title>
+    <updated>2026-10-04T12:00:00Z</updated>
+    <published>2026-10-04T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/003" rel="alternate" type="text/html" />
+    <summary type="text">A library that travels between border towns. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:002</id>
+    <title>Night trains return to the northern route</title>
+    <updated>2026-10-03T12:00:00Z</updated>
+    <published>2026-10-03T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/002" rel="alternate" type="text/html" />
+    <summary type="text">Night trains return to the northern route. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+  <entry>
+    <id>urn:praeco:synthetic:world-dispatch:entry:001</id>
+    <title>Coastal towns share a new flood-warning network</title>
+    <updated>2026-10-02T12:00:00Z</updated>
+    <published>2026-10-02T12:00:00Z</published>
+    <link href="https://world-dispatch.example.test/entries/001" rel="alternate" type="text/html" />
+    <summary type="text">Coastal towns share a new flood-warning network. This fictional source supplies only a short summary and a link. Praeco should not fetch extra article text.</summary>
+  </entry>
+</feed>
